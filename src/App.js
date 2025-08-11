@@ -1,24 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route, NavLink } from "react-router-dom";
+import ProductPage from "./pages/ProductPage";
+import CounterPage from "./pages/CounterPage";
+import APIDataPage from "./pages/APIDataPage";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <nav>
+        <NavLink to="/" end className={({ isActive }) => isActive ? 'active' : ''}>Product</NavLink>
+        <NavLink to="/counter" className={({ isActive }) => isActive ? 'active' : ''}>Counter</NavLink>
+        <NavLink to="/api-data" className={({ isActive }) => isActive ? 'active' : ''}>API Data</NavLink>
+      </nav>
+      <Routes>
+        <Route path="/" element={<ProductPage />} />
+        <Route path="/counter" element={<CounterPage />} />
+        <Route path="/api-data" element={<APIDataPage />} />
+      </Routes>
+    </Router>
   );
 }
 

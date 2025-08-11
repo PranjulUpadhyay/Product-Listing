@@ -1,13 +1,67 @@
+/* index.css */
+
+/* Fonts & Defaults */
 body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(to bottom right, #f8f9fa, #e9ecef);
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  color: #333;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  background: linear-gradient(135deg, #1a73e8, #135ab8);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: opacity 0.3s;
+  padding: 0.4rem 1.1rem;
+  border-radius: 8px;
+  margin: 0 0.2rem;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+nav a.active {
+  box-shadow: 0 4px 16px rgba(26, 115, 232, 0.18);
+  background: #f0f6ff;
+  color: #135ab8;
+  font-weight: 600;
+}
+
+/* Page Container */
+.page-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Button Common Style */
+.btn {
+  background: linear-gradient(135deg, #1a73e8, #135ab8);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #135ab8, #0c3e91);
+  transform: scale(1.05);
 }
