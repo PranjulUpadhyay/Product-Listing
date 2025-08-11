@@ -8,7 +8,7 @@ export default function ProductCard({ product }) {
       </div>
       <div className="product-title">{product.title}</div>
       <div className="product-desc">{product.description}</div>
-      <div className="product-price">{product.price}</div>
+  <div className="product-price">₹{product.price}</div>
       <button className="add-to-cart-btn">Add to Cart</button>
     </div>
   );

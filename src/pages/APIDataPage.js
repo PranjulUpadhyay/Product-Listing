@@ -1,6 +1,3 @@
-import { useEffect, useState } from 'react';
-
-
 // APIDataPage fetches and displays a list of posts from a public API
 import { useEffect, useState } from 'react';
 
