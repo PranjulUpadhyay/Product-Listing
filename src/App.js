@@ -3,6 +3,7 @@ import ProductPage from "./pages/ProductPage";
 import CounterPage from "./pages/CounterPage";
 import APIDataPage from "./pages/APIDataPage";
 
+// Main app with navigation and routing
 function App() {
   return (
     <Router>

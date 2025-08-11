@@ -1,5 +1,7 @@
 import { useState } from 'react';
 
+
+// Simple counter with increment and reset
 export default function CounterPage() {
   const [count, setCount] = useState(0);
 
